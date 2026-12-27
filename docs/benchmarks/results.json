@@ -1,0 +1,102 @@
+{
+  "gcc": "13.2.1",
+  "flags": "-Os -mcpu=cortex-m4 -mfloat-abi=hard",
+  "host": "Linux",
+  "footprint": {
+    "NexOS": {
+      "text": 9200,
+      "data": 0,
+      "bss": 24944
+    },
+    "NexOS minimal": {
+      "text": 8836,
+      "data": 0,
+      "bss": 22864
+    },
+    "FreeRTOS 11.1.0": {
+      "text": 7536,
+      "data": 4,
+      "bss": 21508
+    }
+  },
+  "results": {
+    "qemu": {
+      "NexOS": {
+        "yield_switch": 385,
+        "sem_give_take": 100,
+        "mutex_lock_unlock": 164,
+        "queue_send_receive_16B": 235,
+        "heap_alloc_free_64B": 241,
+        "sem_give_to_task": 471,
+        "queue_send_to_task": 529,
+        "irq_to_task": 485,
+        "tcb_bytes": 128
+      },
+      "NexOS minimal": {
+        "yield_switch": 176,
+        "sem_give_take": 100,
+        "mutex_lock_unlock": 164,
+        "queue_send_receive_16B": 235,
+        "heap_alloc_free_64B": 241,
+        "sem_give_to_task": 227,
+        "queue_send_to_task": 285,
+        "irq_to_task": 241,
+        "tcb_bytes": 128
+      },
+      "FreeRTOS 11.1.0": {
+        "yield_switch": 64,
+        "sem_give_take": 97,
+        "mutex_lock_unlock": 120,
+        "queue_send_receive_16B": 173,
+        "heap_alloc_free_64B": 225,
+        "sem_give_to_task": 237,
+        "queue_send_to_task": 314,
+        "irq_to_task": 222,
+        "tcb_bytes": 80
+      }
+    },
+    "renode": {
+      "NexOS": {
+        "yield_switch": 385,
+        "sem_give_take": 100,
+        "mutex_lock_unlock": 164,
+        "queue_send_receive_16B": 235,
+        "heap_alloc_free_64B": 240,
+        "sem_give_to_task": 471,
+        "queue_send_to_task": 529,
+        "irq_to_task": 486,
+        "tcb_bytes": 128
+      },
+      "NexOS minimal": {
+        "yield_switch": 176,
+        "sem_give_take": 100,
+        "mutex_lock_unlock": 164,
+        "queue_send_receive_16B": 235,
+        "heap_alloc_free_64B": 240,
+        "sem_give_to_task": 226,
+        "queue_send_to_task": 285,
+        "irq_to_task": 242,
+        "tcb_bytes": 128
+      },
+      "FreeRTOS 11.1.0": {
+        "yield_switch": 64,
+        "sem_give_take": 97,
+        "mutex_lock_unlock": 119,
+        "queue_send_receive_16B": 174,
+        "heap_alloc_free_64B": 225,
+        "sem_give_to_task": 236,
+        "queue_send_to_task": 312,
+        "irq_to_task": 222,
+        "tcb_bytes": 80
+      }
+    }
+  },
+  "repeat_differences": {
+    "qemu/NexOS": {},
+    "qemu/NexOS minimal": {},
+    "qemu/FreeRTOS 11.1.0": {},
+    "renode/NexOS": {},
+    "renode/NexOS minimal": {},
+    "renode/FreeRTOS 11.1.0": {}
+  }
+}

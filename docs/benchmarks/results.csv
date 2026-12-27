@@ -1,0 +1,55 @@
+emulator,kernel,metric,value,unit
+qemu,NexOS,yield_switch,385,instructions
+qemu,NexOS,sem_give_take,100,instructions
+qemu,NexOS,mutex_lock_unlock,164,instructions
+qemu,NexOS,queue_send_receive_16B,235,instructions
+qemu,NexOS,heap_alloc_free_64B,241,instructions
+qemu,NexOS,sem_give_to_task,471,instructions
+qemu,NexOS,queue_send_to_task,529,instructions
+qemu,NexOS,irq_to_task,485,instructions
+qemu,NexOS,tcb_bytes,128,bytes
+qemu,NexOS minimal,yield_switch,176,instructions
+qemu,NexOS minimal,sem_give_take,100,instructions
+qemu,NexOS minimal,mutex_lock_unlock,164,instructions
+qemu,NexOS minimal,queue_send_receive_16B,235,instructions
+qemu,NexOS minimal,heap_alloc_free_64B,241,instructions
+qemu,NexOS minimal,sem_give_to_task,227,instructions
+qemu,NexOS minimal,queue_send_to_task,285,instructions
+qemu,NexOS minimal,irq_to_task,241,instructions
+qemu,NexOS minimal,tcb_bytes,128,bytes
+qemu,FreeRTOS 11.1.0,yield_switch,64,instructions
+qemu,FreeRTOS 11.1.0,sem_give_take,97,instructions
+qemu,FreeRTOS 11.1.0,mutex_lock_unlock,120,instructions
+qemu,FreeRTOS 11.1.0,queue_send_receive_16B,173,instructions
+qemu,FreeRTOS 11.1.0,heap_alloc_free_64B,225,instructions
+qemu,FreeRTOS 11.1.0,sem_give_to_task,237,instructions
+qemu,FreeRTOS 11.1.0,queue_send_to_task,314,instructions
+qemu,FreeRTOS 11.1.0,irq_to_task,222,instructions
+qemu,FreeRTOS 11.1.0,tcb_bytes,80,bytes
+renode,NexOS,yield_switch,385,instructions
+renode,NexOS,sem_give_take,100,instructions
+renode,NexOS,mutex_lock_unlock,164,instructions
+renode,NexOS,queue_send_receive_16B,235,instructions
+renode,NexOS,heap_alloc_free_64B,240,instructions
+renode,NexOS,sem_give_to_task,471,instructions
+renode,NexOS,queue_send_to_task,529,instructions
+renode,NexOS,irq_to_task,486,instructions
+renode,NexOS,tcb_bytes,128,bytes
+renode,NexOS minimal,yield_switch,176,instructions
+renode,NexOS minimal,sem_give_take,100,instructions
+renode,NexOS minimal,mutex_lock_unlock,164,instructions
+renode,NexOS minimal,queue_send_receive_16B,235,instructions
+renode,NexOS minimal,heap_alloc_free_64B,240,instructions
+renode,NexOS minimal,sem_give_to_task,226,instructions
+renode,NexOS minimal,queue_send_to_task,285,instructions
+renode,NexOS minimal,irq_to_task,242,instructions
+renode,NexOS minimal,tcb_bytes,128,bytes
+renode,FreeRTOS 11.1.0,yield_switch,64,instructions
+renode,FreeRTOS 11.1.0,sem_give_take,97,instructions
+renode,FreeRTOS 11.1.0,mutex_lock_unlock,119,instructions
+renode,FreeRTOS 11.1.0,queue_send_receive_16B,174,instructions
+renode,FreeRTOS 11.1.0,heap_alloc_free_64B,225,instructions
+renode,FreeRTOS 11.1.0,sem_give_to_task,236,instructions
+renode,FreeRTOS 11.1.0,queue_send_to_task,312,instructions
+renode,FreeRTOS 11.1.0,irq_to_task,222,instructions
+renode,FreeRTOS 11.1.0,tcb_bytes,80,bytes

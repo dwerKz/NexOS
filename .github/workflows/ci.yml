@@ -1,0 +1,33 @@
+name: ci
+on: [push, pull_request]
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install toolchain and analysers
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gcc-arm-none-eabi libnewlib-arm-none-eabi cmake ninja-build \
+            qemu-system-arm cppcheck clang-tidy clang-format python3-pytest
+      - name: Install Renode 1.17.1
+        run: |
+          sudo mkdir -p /opt/renode
+          curl -sSfL https://github.com/renode/renode/releases/download/v1.17.1/renode-1.17.1.linux-portable.tar.gz |
+            sudo tar xz -C /opt/renode --strip-components=1
+      - name: Fetch FreeRTOS (benchmark reference only)
+        run: tools/benchmark/fetch_freertos.sh
+      - name: Format, build, test, analyse
+        run: tools/scripts/check.sh
+      - name: Benchmarks
+        run: python3 tools/benchmark/run_benchmarks.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reports
+          path: |
+            build/host/report.xml
+            build/arm/report.xml
+            docs/benchmarks/

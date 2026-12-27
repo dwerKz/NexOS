@@ -1,0 +1,10 @@
+// Renode's STM32F4 model plus the DWT cycle counter. The init block replaces
+// the stock one, whose only extra effect is an SVD download at load time.
+using "platforms/cpus/stm32f4.repl"
+
+dwt: Miscellaneous.DWT @ sysbus 0xE0001000
+    frequency: 72000000
+
+sysbus:
+    init:
+        Tag <0x40021000, 0x40021003> "GPIOE_MODER" 0xFFFFFFFF
